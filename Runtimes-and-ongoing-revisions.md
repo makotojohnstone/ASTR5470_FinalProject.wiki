@@ -1,0 +1,5 @@
+Here, we list a few aspects of the code that will be improved in future versions. 
+
+* **Apertures**: The current program assumes a circular aperture, but other aperture shapes (elliptical, etc) will be incorporated in the future. A complication in the code is that since the sources are placed throughout a square region, a grid of non-overlapping circular apertures leaves gaps. The current code allows the apertures to instead overlap, and then excludes "redundant" measurements by via the function `check_overlap()`. Future versions will explore other methods of addressing this. 
+
+* **Runtimes**: Though the program is parallelized, we note that runtimes will be considerably large for higher spatial resolution models. In principle, if the pixel size is less than the resolution/aperture size, then your results should be consistent. We urge you to consider this when selecting your input parameters to reduce the total runtime. 
